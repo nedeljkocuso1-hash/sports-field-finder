@@ -1,0 +1,13 @@
+PyQt5
+PyQtWebEngine
+geopandas
+rasterio
+folium
+scikit-learn
+scipy
+matplotlib
+contextily
+SQLAlchemy
+GeoAlchemy2
+psycopg2-binary
+requests
